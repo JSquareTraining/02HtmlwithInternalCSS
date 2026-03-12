@@ -1,0 +1,281 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Student Portfolio</title>
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+
+        body {
+            font-family: Georgia;
+            background-color: #f1f5ff;
+            margin: 0;
+        }
+
+        /* HEADER */
+
+        .header {
+            background-color: #1e40af;
+            text-align: center;
+            padding: 40px;
+            color: white;
+        }
+
+        .avatar {
+            font-size: 45px;
+            margin-bottom: 10px;
+        }
+
+        /* NAVIGATION */
+
+        .nav {
+            background-color: #3b82f6;
+            text-align: center;
+            padding: 12px;
+        }
+
+            .nav a {
+                color: white;
+                text-decoration: none;
+                margin: 10px;
+                padding: 8px 18px;
+                display: inline-block;
+                font-size: 14px;
+            }
+
+                .nav a:hover {
+                    background-color: white;
+                    color: #1e40af;
+                    border-radius: 4px;
+                }
+
+        /* SECTIONS */
+
+        .section {
+            width: 750px;
+            margin: 40px auto;
+        }
+
+            .section h2 {
+                color: #1e40af;
+                border-bottom: 2px solid #3b82f6;
+                padding-bottom: 6px;
+            }
+
+        /* ABOUT */
+
+        .about {
+            background-color: white;
+            padding: 20px;
+            border: 1px solid #dbeafe;
+            margin-top: 15px;
+            line-height: 1.7;
+        }
+
+        /* SKILLS */
+
+        .skill {
+            background-color: white;
+            border: 1px solid #dbeafe;
+            width: 160px;
+            padding: 15px;
+            margin: 10px;
+            display: inline-block;
+            text-align: center;
+            border-radius: 5px;
+        }
+
+            .skill i {
+                font-size: 24px;
+                color: #3b82f6;
+                margin-bottom: 6px;
+            }
+
+        .bar {
+            background-color: #e5e7eb;
+            height: 8px;
+            margin-top: 8px;
+        }
+
+        .fill {
+            background-color: #3b82f6;
+            height: 8px;
+        }
+
+        /* PROJECTS */
+
+        .project {
+            background-color: white;
+            border: 1px solid #dbeafe;
+            width: 220px;
+            padding: 18px;
+            margin: 10px;
+            display: inline-block;
+            border-radius: 5px;
+        }
+
+            .project i {
+                font-size: 24px;
+                color: #3b82f6;
+                margin-bottom: 8px;
+            }
+
+        /* CONTACT */
+
+        .contact {
+            background-color: #1e40af;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            border-radius: 5px;
+        }
+
+        .button {
+            background-color: white;
+            color: #1e40af;
+            padding: 10px 20px;
+            text-decoration: none;
+            display: inline-block;
+            margin: 10px;
+            border-radius: 4px;
+        }
+
+            .button:hover {
+                background-color: #e5e7eb;
+            }
+
+        /* FOOTER */
+
+        .footer {
+            background-color: #1e40af;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <div class="header">
+        <div class="avatar"><i class="fa-solid fa-user"></i></div>
+        <h1>Aarav Sharma</h1>
+        <p><i class="fa-solid fa-code"></i> Web Design Student</p>
+    </div>
+
+    <!-- NAVIGATION -->
+
+    <div class="nav">
+        <a href="#"><i class="fa-solid fa-house"></i> Home</a>
+        <a href="#"><i class="fa-solid fa-user"></i> About</a>
+        <a href="#"><i class="fa-solid fa-lightbulb"></i> Skills</a>
+        <a href="#"><i class="fa-solid fa-folder-open"></i> Projects</a>
+        <a href="#"><i class="fa-solid fa-envelope"></i> Contact</a>
+    </div>
+
+    <!-- ABOUT -->
+
+    <div class="section">
+
+        <h2><i class="fa-solid fa-user"></i> About Me</h2>
+
+        <div class="about">
+            <p>
+                Hi! I am Aarav, a student who loves building websites using HTML and CSS.
+                I enjoy learning web design and creating simple but beautiful webpages.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- SKILLS -->
+
+    <div class="section">
+
+        <h2><i class="fa-solid fa-laptop-code"></i> My Skills</h2>
+
+        <div class="skill">
+            <i class="fa-brands fa-html5"></i>
+            <h4>HTML</h4>
+            <div class="bar">
+                <div class="fill" style="width:90%"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <i class="fa-brands fa-css3-alt"></i>
+            <h4>CSS</h4>
+            <div class="bar">
+                <div class="fill" style="width:70%"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <i class="fa-brands fa-js"></i>
+            <h4>JavaScript</h4>
+            <div class="bar">
+                <div class="fill" style="width:40%"></div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- PROJECTS -->
+
+    <div class="section">
+
+        <h2><i class="fa-solid fa-diagram-project"></i> Projects</h2>
+
+        <div class="project">
+            <i class="fa-solid fa-globe"></i>
+            <h4>My First Website</h4>
+            <p>Simple personal webpage created using HTML.</p>
+        </div>
+
+        <div class="project">
+            <i class="fa-solid fa-table"></i>
+            <h4>Marks Table</h4>
+            <p>Student marks table created using HTML tables.</p>
+        </div>
+
+        <div class="project">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <h4>Product Page</h4>
+            <p>Basic product advertisement webpage.</p>
+        </div>
+
+    </div>
+
+    <!-- CONTACT -->
+
+    <div class="section">
+
+        <div class="contact">
+            <h2><i class="fa-solid fa-envelope"></i> Contact Me</h2>
+
+            <p>Email: aarav@email.com</p>
+
+            <a href="#" class="button">
+                <i class="fa-solid fa-paper-plane"></i> Send Email
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+
+    <div class="footer">
+        <i class="fa-solid fa-code"></i> © 2026 Student Portfolio
+    </div>
+
+</body>
+</html>
